@@ -39,10 +39,11 @@ Work experience
   * Knowledge Acquisition and Dialogue Process Research Team, Guardian Robot Project, RIKEN
   * Supervisor: Dr. Koichiro Yoshino
 
-<!-- Academic Services
+Academic Services
 =====
 * Conference Reviewer
-  * ICASSP: 2025 -->
+  * ICASSP: 2025, 2026
+  * ACL Rolling Review: 2026
 
 Skills
 ======
